@@ -12,15 +12,15 @@
   "dependencies": {
     "@zkgate/sdk": "*",
     "circomlibjs": "^0.1.7",
-    "next": "^16.4.6",
+    "next": "^16.5.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "snarkjs": "^0.7.4"
   },
   "devDependencies": {
     "@types/node": "^22.10.0",
-    "@types/react": "^19.0.0",
-    "@types/react-dom": "^19.0.0",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
     "typescript": "^5.7.2"
   }
 }
