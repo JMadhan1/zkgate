@@ -16,7 +16,7 @@
   },
   "dependencies": {
     "snarkjs": "^0.7.4",
-    "circomlibjs": "^0.1.7"
+    "circomlibjs": "^0.2.0"
   },
   "files": ["src"],
   "license": "MIT"
